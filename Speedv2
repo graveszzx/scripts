@@ -10,7 +10,7 @@ end
 
 local connections = {}
 
-local SURVIVOR_SPEED = 19
+local SURVIVOR_SPEED = 18.1
 local KILLER_SPEED = 20
 local looping = false
 
